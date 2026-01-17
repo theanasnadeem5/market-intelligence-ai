@@ -1,5 +1,12 @@
+<<<<<<< HEAD
 pandas
 numpy
 scikit-learn
 matplotlib
 
+=======
+pandas
+numpy
+scikit-learn
+matplotlib
+>>>>>>> 592fc584c52374c3df68d824cc68f74a2b3c3fc0
